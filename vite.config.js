@@ -1,10 +1,12 @@
+import { resolve } from "path";
 import { defineConfig } from "vite";
 
 export default defineConfig({
+  base: "/owlbear-toggle-name/",
   build: {
     rollupOptions: {
       input: {
-        background: "background.html",
+        background: resolve(__dirname, "background.html"),
       },
     },
   },
