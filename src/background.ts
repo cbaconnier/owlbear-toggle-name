@@ -9,7 +9,7 @@ OBR.onReady(() => {
     id: `${ID}/context-menu`,
     icons: [
       {
-        icon: "/eye.svg",
+        icon: "/owlbear-toggle-name/eye.svg",
         label: "Hide Name",
         filter: {
           roles: ["GM"],
@@ -29,7 +29,7 @@ OBR.onReady(() => {
         },
       },
       {
-        icon: "/eye-off.svg",
+        icon: "/owlbear-toggle-name/eye-off.svg",
         label: "Show Name",
         filter: {
           roles: ["GM"],
