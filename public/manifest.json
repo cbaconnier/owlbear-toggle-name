@@ -1,0 +1,9 @@
+{
+  "name": "Toggle Token Name",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "description": "Hide or reveal token names from players as a GM.",
+  "author": "cbaconnier",
+  "homepage_url": "https://github.com/cbaconnier/owlbear-toggle-name",
+  "background_url": "/background.html"
+}
